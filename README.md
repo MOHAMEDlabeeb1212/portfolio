@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mohamed Labeeb M — Personal Portfolio
 
 A **futuristic, animation-heavy** personal portfolio built with React.js, featuring:
@@ -117,3 +118,6 @@ Outputs optimised static files to `/build`. Deploy to **Netlify**, **Vercel**, o
 ## 📄 License
 
 Feel free to use and adapt for your own portfolio. Credit appreciated!
+=======
+# portfolio
+>>>>>>> a0860d38db339d9b826dca0b086450df1800d4c7
